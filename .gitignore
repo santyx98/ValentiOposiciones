@@ -6,6 +6,18 @@
 !styles.css
 !CNAME
 !.gitignore
+!.gitattributes
+!CLAUDE.md
+
+# Normas, notas y comprobaciones para Claude (no se publican: el flujo de GitHub Pages las quita)
+!docs/
+!docs/**
+!.claude/
+!.claude/settings.json
+!herramientas/
+!herramientas/**
+!.github/
+!.github/**
 
 # Excepciones para assets/img
 !assets/
