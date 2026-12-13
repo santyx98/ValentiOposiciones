@@ -4,7 +4,7 @@ Web de venta del material de Claudia Fernández García para las oposiciones de 
 
 ## Dónde vive
 
-- Repositorio santyx98/ValentiOposiciones, público (transferido desde santiagojprofe el 13/12/2026: los enlaces antiguos redirigen). GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`). Sube a `main` solo cuando el usuario lo pida.
+- Repositorio santyx98/ValentiOposiciones, público (transferido desde santiagojprofe el 13/12/2026: los enlaces antiguos redirigen). GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`). Se sube a `main` directamente, como dicen las normas comunes.
 - Toda la web está en `index.html` (con el JavaScript en línea) y `styles.css`, con las imágenes en `assets/img`. GitHub Pages distingue mayúsculas en los nombres de archivo e ignora `_headers`.
 - `.gitignore` es una lista blanca: un archivo nuevo que deba subirse hay que añadirlo a la lista.
 - En la carpeta del ordenador hay material privado que no está en GitHub ni en las sesiones en la nube: los PDF del temario (`archivosPDF`), las carpetas de clientes, el listado de ventas y `MarcaDeAgua.exe`. Nunca van al repositorio.
