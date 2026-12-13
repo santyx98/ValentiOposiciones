@@ -4,7 +4,7 @@ Web de venta del material de Claudia Fernández García para las oposiciones de 
 
 ## Dónde vive
 
-- Repositorio santiagojprofe/ValentiOposiciones, público. GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`). Sube a `main` solo cuando el usuario lo pida.
+- Repositorio santyx98/ValentiOposiciones, público (transferido desde santiagojprofe el 13/12/2026: los enlaces antiguos redirigen). GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`). Sube a `main` solo cuando el usuario lo pida.
 - Toda la web está en `index.html` (con el JavaScript en línea) y `styles.css`, con las imágenes en `assets/img`. GitHub Pages distingue mayúsculas en los nombres de archivo e ignora `_headers`.
 - `.gitignore` es una lista blanca: un archivo nuevo que deba subirse hay que añadirlo a la lista.
 - En la carpeta del ordenador hay material privado que no está en GitHub ni en las sesiones en la nube: los PDF del temario (`archivosPDF`), las carpetas de clientes, el listado de ventas y `MarcaDeAgua.exe`. Nunca van al repositorio.
@@ -26,7 +26,7 @@ El formulario envía a Web3Forms nombre, correo, producto (“Temario”, “pro
 
 ## Venta y entrega (solo en el ordenador)
 
-`MarcaDeAgua.exe` pide los datos del comprador y los temas y crea en `archivosPDF` una carpeta con sus temas con marca de agua, páginas convertidas en imagen y comprimidos. Se envían en un archivo comprimido con contraseña. El código (`assets/marcaAgua.py`) está en el repositorio privado santiagojprofe/ValentiOpositionces-tools (con esa errata), nunca en este. Si se modifica, se recompila con “compilar codigo.ps1” y se sube a ese repositorio. Los datos de clientes se usan solo para la tarea y no se repiten.
+`MarcaDeAgua.exe` pide los datos del comprador y los temas y crea en `archivosPDF` una carpeta con sus temas con marca de agua, páginas convertidas en imagen y comprimidos. Se envían en un archivo comprimido con contraseña. El código (`assets/marcaAgua.py`) está en el repositorio privado santyx98/ValentiOpositionces-tools (con esa errata), nunca en este. Si se modifica, se recompila con “compilar codigo.ps1” y se sube a ese repositorio. Los datos de clientes se usan solo para la tarea y no se repiten.
 
 ## Diseño heredado
 

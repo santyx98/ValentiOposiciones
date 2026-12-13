@@ -6,7 +6,6 @@ Estado, decisiones vivas y pendientes. Ediciones puntuales, en el mismo commit q
 
 - Publicada en valentioposiciones.com. La oferta vigente es la de `CLAUDE.md` y `herramientas/datos.mjs`.
 - Desde el 12/12/2026 las normas y las notas viven en el repositorio (antes, en el proyecto de claude.ai).
-- La sesión de claude.ai que preparó este cambio no tiene permiso de escritura en santiagojprofe/ValentiOposiciones: los cambios se suben desde Claude Code en el ordenador o con la cuenta santiagojprofe.
 
 ## Decisiones
 
