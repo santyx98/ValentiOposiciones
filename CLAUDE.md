@@ -26,7 +26,7 @@ El formulario envía a Web3Forms nombre, correo, producto (“Temario”, “pro
 
 ## Venta y entrega (solo en el ordenador)
 
-`MarcaDeAgua.exe` pide los datos del comprador y los temas y crea en `archivosPDF` una carpeta con sus temas con marca de agua, páginas convertidas en imagen y comprimidos. Se envían en un archivo comprimido con contraseña. El código (`assets/marcaAgua.py`) está en el repositorio privado santyx98/ValentiOposiciones-tools, nunca en este. Si se modifica, se recompila con “compilar codigo.ps1” y se sube a ese repositorio. Los datos de clientes se usan solo para la tarea y no se repiten.
+`MarcaDeAgua.exe` pide los datos del comprador y los temas y crea en `archivosPDF` una carpeta con sus temas con marca de agua, páginas convertidas en imagen y comprimidos. Se envían en un archivo comprimido con contraseña. El ejecutable, “compilar codigo.ps1” y el código (`assets/marcaAgua.py`) están en `valenti/marca-de-agua` del repositorio privado santyx98/webs-privado, nunca en este. Llegan allí solos desde la carpeta de OneDrive con su script de sincronización. Si se modifica el código, se recompila con “compilar codigo.ps1” en esa carpeta de OneDrive. Los datos de clientes se usan solo para la tarea y no se repiten.
 
 ## Diseño heredado
 
