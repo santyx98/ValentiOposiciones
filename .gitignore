@@ -19,9 +19,9 @@
 !.github/
 !.github/**
 
-# Documentación de las oposiciones de Maestros (no se publica en la web)
-!magisterio/
-!magisterio/**
+# Las notas y la documentación de Maestros están en el repositorio privado webs-privado
+docs/notas.md
+magisterio/
 
 # Excepciones para assets/img
 !assets/

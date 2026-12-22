@@ -4,7 +4,7 @@ Web de venta del material de Claudia Fernández García para las oposiciones de 
 
 ## Dónde vive
 
-- Repositorio santyx98/ValentiOposiciones, público (transferido desde santiagojprofe el 13/12/2026: los enlaces antiguos redirigen). GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`, `magisterio`). Se sube a `main` directamente, como dicen las normas comunes.
+- Repositorio santyx98/ValentiOposiciones, público (transferido desde santiagojprofe el 13/12/2026: los enlaces antiguos redirigen). GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`). Se sube a `main` directamente, como dicen las normas comunes.
 - Toda la web está en `index.html` (con el JavaScript en línea) y `styles.css`, con las imágenes en `assets/img`. GitHub Pages distingue mayúsculas en los nombres de archivo e ignora `_headers`.
 - `.gitignore` es una lista blanca: un archivo nuevo que deba subirse hay que añadirlo a la lista.
 - En la carpeta del ordenador hay material privado que no está en GitHub ni en las sesiones en la nube: los PDF del temario (`archivosPDF`), las carpetas de clientes, el listado de ventas y `MarcaDeAgua.exe`. Nunca van al repositorio.
@@ -30,7 +30,10 @@ El formulario envía a Web3Forms nombre, correo, producto (“Temario”, “pro
 
 ## Diseño heredado
 
-La web es anterior a las normas comunes. No la cambies para cumplirlas sin que te lo pida. Lo que choca está en `docs/notas.md`, en Pendientes.
+La web es anterior a las normas comunes. No la cambies para cumplirlas sin que te lo pida. Lo que choca está en las notas, en Pendientes. La documentación de las oposiciones de Maestros está en `valenti/magisterio` de santyx98/webs-privado.
+
+## Notas
+
+Las notas (estado, decisiones y pendientes) están en `notas/valenti.md` del repositorio privado santyx98/webs-privado, porque este es público. Donde las normas comunes dicen `docs/notas.md`, vale ese archivo. En el ordenador está en `C:\dev\webs-privado` (haz `git pull` antes de leerlo). En la nube, añade o clona ese repositorio. Léelas si la tarea depende de algo decidido o pendiente. Se cambian allí con ediciones puntuales y se suben a su `main` después de subir el cambio de la web. Si no tienes acceso, dilo y no crees otras notas aquí.
 
 @docs/normas-comunes.md
-@docs/notas.md
