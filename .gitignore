@@ -19,6 +19,10 @@
 !.github/
 !.github/**
 
+# Documentación de las oposiciones de Maestros (no se publica en la web)
+!magisterio/
+!magisterio/**
+
 # Excepciones para assets/img
 !assets/
 !assets/img/
